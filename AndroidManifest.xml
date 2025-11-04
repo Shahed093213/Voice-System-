@@ -1,0 +1,13 @@
+<manifest package="com.farhan.voicesystem">
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <application
+        android:allowBackup="true"
+        android:label="Voice System">
+        <activity android:name=".MainActivity"
+                  android:exported="true"/>
+        <service android:name=".VoiceService"
+                 android:foregroundServiceType="microphone"/>
+    </application>
+</manifest>
